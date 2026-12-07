@@ -1,0 +1,30 @@
+body {
+  background-color: black;
+}
+
+h1 {
+  background-color: orange;
+  color: white;
+  text-align: center;
+  text-decoration: underline;
+  /* text-decoration: line-through; */
+  font-size: 45px;
+  width: 600px;
+  margin: auto;
+}
+div {
+  height: 100px;
+  width: 100px;
+  background-color: crimson;
+  border: 5px solid orange;
+  /* border-radius: 20px; */
+  /* border-radius: 50%; */
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  color: white;
+  /* padding: 50px; */
+  /* margin: 50px; */
+  /* padding-left: 40px; */
+  /* padding-bottom: 60px; */
+  /* margin-left: 100px; */
+}
